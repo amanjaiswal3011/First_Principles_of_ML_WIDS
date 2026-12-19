@@ -12,9 +12,3 @@ My work for the 4-week *First Principles of ML* project, mentored by Gururaj.
 - `numpy-tutorial.ipynb`: arrays, broadcasting, linear algebra, random numbers. Ends with `mse_loss`, `sigmoid`, `min_max_scale` and self-check assertion tests.
 - `matplotlib-tutorial.ipynb`: line, scatter, bar, heatmap, contour, 3D plots, and answers to the open questions.
 
-## Run it
-```
-pip install numpy matplotlib jupyter
-jupyter notebook
-```
-Or open any notebook in Google Colab.
