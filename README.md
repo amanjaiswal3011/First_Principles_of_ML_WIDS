@@ -3,8 +3,8 @@
 My work for the 4-week *First Principles of ML* project, mentored by Gururaj.
 
 ## Structure
-| Folder | Contents | Status |
-|--------|----------|--------|
+| Folder | Contents | 
+|--------|----------|
 | `week0/` | Python intro, NumPy and Matplotlib tutorials (exercises completed)
 
 ## Week 0
